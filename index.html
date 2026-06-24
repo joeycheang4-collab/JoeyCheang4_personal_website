@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Joey Cheang Personal Website</title>
+    <link rel='stylesheet' href='https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css'>
+<link rel='stylesheet' href='https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&amp;display=swap'><link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="zh-TW">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>鄭詠怡的個人網站</title>
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght=600;700&family=Noto+Serif+TC:wght=400;600;900&family=Playfair+Display:ital,wght@1,600;1,700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <audio id="bgMusic" src="https://pub-z2.csb.app/pepZuuw1A5w.mp3" loop></audio>
+
+  <nav class="navbar">
+    <div class="menu-toggle" id="menuToggle">
+      <i class="ri-menu-line"></i>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">首頁</a></li>
+      <li><a href="#about">關於我</a></li>
+      <li><a href="#skills">技能專長</a></li>
+      <li><a href="#research">科研經歷</a></li>
+      <li><a href="#experience">個人經歷</a></li>
+      <li><a href="#portfolio">作品證書</a></li>
+      <li><a href="javascript:void(0);" id="musicNavBtn"><i class="ri-music-2-fill"></i> <span id="musicStatusText">音樂：關閉</span></a></li>
+    </ul>
+  </nav>
+
+  <section id="home" class="hero-section">
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+      <div class="avatar-container">
+        <div class="circular-visualizer" id="visualizerCircle"></div>
+
+        <div class="avatar-wrapper">
+          <img src="https://a1.ax1x.com/2026/06/23/FTyb4.jpg" alt="鄭詠怡" class="avatar">
+        </div>
+      </div>
+
+      <h1 class="my-name">鄭詠怡</h1>
+
+      <div class="typing-container">
+        <p class="my-english-name">Cheang Weng I</p>
+      </div>
+
+      <div class="slogan-box">
+        <p class="hero-slogan">✨ 見賢思齊焉，見不賢而內自省 ✨</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="content-section bg-macaron-yellow">
+    <div class="container">
+      <h2 class="section-title"><i class="ri-heart-3-fill"></i> 關於我與基本資料</h2>
+      <div class="info-card">
+        <p><i class="ri-hotel-line"></i> <strong>中學學校：</strong>聖若瑟教區中學第五校英文部 (高二)</p>
+        <p><i class="ri-mail-send-line"></i> <strong>聯絡信箱：</strong><a href="mailto:joeycheang4@gmail.com">joeycheang4@gmail.com</a></p>
+        <p><i class="ri-phone-line"></i> <strong>聯絡電話：</strong><a href="tel:+85363300190">853+63300190</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="content-section bg-macaron-green">
+    <div class="container">
+      <h2 class="section-title"><i class="ri-magic-fill"></i> 技能與專長</h2>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <i class="ri-quill-pen-line skill-icon"></i>
+          <h3>硬筆書法 & 文學寫作</h3>
+          <p>具備扎實的文字功底與美學排版能力，多次榮獲國際及地區硬筆書法大賽金獎與入選獎。</p>
+          <div class="stars">⭐⭐⭐⭐⭐</div>
+
+          <div class="macaron-btn-container">
+            <button class="macaron-btn btn-peach" onclick="openArtwork('https://a1.ax1x.com/2026/06/24/Fciz5.jpg', '《前赤壁賦》 蘇軾')"></button>
+            <button class="macaron-btn btn-blue" onclick="openArtwork('https://a1.ax1x.com/2026/06/24/FcQgm.jpg', '《琵琶行》 白居易')"></button>
+            <button class="macaron-btn btn-purple" onclick="window.open('https://1drv.ms/w/c/27c7ea547a73ce9d/IQA34LfMzVw6ToRpR7BbfEubAXma2an38-PcfRg5uobu7Fc?e=3wKrGs', '_blank')"></button>
+          </div>
+        </div>
+        <div class="skill-card">
+          <i class="ri-video-download-line skill-icon"></i>
+          <h3>多媒體製作 (剪映)</h3>
+          <p>精通剪映等剪輯軟體，能獨立完成影音企劃、轉場特效及節奏卡點，具備豐富故事線思維。</p>
+          <div class="stars">⭐⭐⭐⭐</div>
+        </div>
+        <div class="skill-card">
+          <i class="ri-palette-line skill-icon"></i>
+          <h3>視覺設計 (Photoshop)</h3>
+          <p>熟練運用 Photoshop 進行圖像修飾、色彩調整與排版設計，具備良好的美學排版與視覺平衡感。</p>
+          <div class="stars">⭐⭐⭐</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="research" class="content-section bg-macaron-purple">
+    <div class="container">
+      <h2 class="section-title"><i class="ri-flask-fill"></i> 個人科研經歷</h2>
+      <div class="research-box">
+        <div class="status-badge">🔥 《高考》期刊投遞中</div>
+        <h3>溫度對酵母菌無氧呼吸發酵速率的探究實驗研究</h3>
+        <p class="research-author">作者：鄭詠怡（澳門聖若瑟教區中學第五校）</p>
+
+        <div class="research-summary">
+          <h4><i class="ri-article-line"></i> 實驗摘要：</h4>
+          <p>為探究短時反應條件下溫度對酵母菌無氧呼吸速率的影響，本實驗設置 4℃、25℃、40℃、60℃ 四組梯度溫度。實測產氣峰值分別為：4℃組 0.6cm、25℃組 3.1cm、40℃組 4.2cm、60℃組 8.3cm。</p>
+          <p>在 30 分鐘短時發酵條件下，60℃ 實驗組產氣量最高，該結果與長期恆溫發酵得出 40℃ 為最適溫度的經典結論存在明顯差異。分析表明，短時高溫尚未造成呼吸酶變性失活，反而加速了底物分解與分子運動。本實驗對高中生物實驗教學、高考非理想實驗現象題型分析具備較高的實際參考價值與學術推廣價值。</p>
+
+          <div style="text-align: center; margin-top: 25px;">
+            <a href="https://1drv.ms/w/c/27c7ea547a73ce9d/IQDqrs4oz1QpQogidodzQ2nrAWcoohX3HKVVVpiqWX1WdtM?e=NyocmG" target="_blank" style="display: inline-flex; align-items: center; gap: 10px; background: linear-gradient(135deg, #7C3AED 0%, #5B21B6 100%); color: white; text-decoration: none; padding: 14px 30px; border-radius: 30px; font-weight: 600; font-size: 0.95rem; box-shadow: 0 4px 15px rgba(124, 58, 237, 0.3); transition: all 0.3s ease; text-align: center; max-width: 100%; line-height: 1.4;">
+              <i class="ri-profile-line" style="font-size: 1.2rem;"></i> 📄 《溫度對酵母菌無氧呼吸發酵速率的探究實驗研究》完整報告
+            </a>
+          </div>
+        </div>
+
+        <div class="research-tags" style="margin-top: 20px;">
+          <span>#酵母菌</span><span>#無氧呼吸</span><span>#酶活性</span><span>#高中生物實驗</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience" class="content-section bg-macaron-blue">
+    <div class="container">
+      <h2 class="section-title"><i class="ri-compass-discover-fill"></i> 個人經歷與學術活動</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h4>復旦大學「中國經濟與金融」高中生夏令營</h4>
+            <span class="timeline-date">2024 年</span>
+            <p>參與復旦大學舉辦的中文高中生夏令營，修讀經濟與金融專題課程並順利結業，拓展國際金融視野與學術思維。</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h4>雷山縣司法局「憲法宣傳周」法治主題詩歌徵文比賽</h4>
+            <span class="timeline-date">2025 年</span>
+            <p>將文學寫作特長與法治宣導結合，創作出的法治主題詩歌，榮獲入圍獎。</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h4>「文影傳承」中華文化與金融歷史徵文比賽</h4>
+            <span class="timeline-date">近期</span>
+            <p>參加由澳門大學澳門研究中心及澳門大學中國歷史文化中心聯合舉辦的徵文比賽，深入探索五千年中華文化，榮獲高中組優秀獎。</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h4>澳門手作人創意製作比賽</h4>
+            <span class="timeline-date">2025 年</span>
+            <p>在學生組中展現創意與手作技巧，榮獲優異獎。</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h4>第15屆澳門青少年外交知識競賽</h4>
+            <span class="timeline-date">近期</span>
+            <p>參與全澳外交知識競賽，拓寬國際政治視野.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="portfolio" class="content-section bg-macaron-peach">
+    <div class="container">
+      <h2 class="section-title"><i class="ri-gallery-upload-fill"></i> 個人證書與作品展示</h2>
+      <p class="section-subtitle">中學階段榮獲之國際、地區榮譽及學術成果</p>
+
+      <div class="portfolio-grid">
+        <div class="portfolio-card highlight-gold-card">
+          <div class="portfolio-img-box"><img src="https://a1.ax1x.com/2026/06/24/FcS1x.jpg" alt="學院之路國際邀請展金獎"></div>
+          <div class="portfolio-info">
+            <span class="badge b-gold"><i class="ri-vip-crown-fill"></i> 國際金獎</span>
+            <h3>學院之路藝術作品邀請展</h3>
+            <p class="sub-award-text">硬筆書法作品 - 金獎</p>
+
+            <div class="professor-review-box">
+              <div class="review-title">
+                <i class="ri-quill-pen-fill"></i>
+                <strong>張樹新 導師評語</strong>
+                <span class="professor-title">清華大學美術學院教授 / 博士生導師</span>
+              </div>
+              <p class="review-content">「這幅書法作品整體布局整齊，字形結構比較穩定，顯示出基本功扎實。筆畫處理上略顯僵硬，可以在練習時注意筆畫的起承轉合，提升線條流暢度和靈活性，同時適當加強對字與字之間空白的勻稱處理。以提高作品的整體美感，繼續加強熟練度，相信會有更大提升。」</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-card highlight-gold-card">
+          <div class="portfolio-img-box"><img src="https://a1.ax1x.com/2026/06/23/FTsl9.jpg" alt="一帶一路美美與共金獎"></div>
+          <div class="portfolio-info">
+            <span class="badge b-gold"><i class="ri-vip-crown-fill"></i> 國際金獎</span>
+            <h3>一帶一路·美美與共</h3>
+            <p class="sub-award-text">硬筆作品徵集 - 金獎</p>
+
+            <div class="professor-review-box">
+              <div class="review-title">
+                <i class="ri-global-line"></i>
+                <strong>國際藝術交流展展會簡介</strong>
+                <span class="professor-title">12國駐華大使館聯合參與文化交流</span>
+              </div>
+              <p class="review-content">本人書法作品入選第三屆「一帶一路·美美與共」國際藝術交流展，本次展覽由阿爾巴尼亞、馬里、喀麥隆、北馬其頓、愛爾蘭、科特帝瓦、博茨瓦納、萊索托、聖多美和普林西比、多哥、多米尼克、塞拉利昂共計12國駐華大使館聯合參與文化交流，作品為中外文化互通作出貢獻。</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-card highlight-gold-card">
+          <div class="portfolio-img-box"><img src="https://a1.ax1x.com/2026/06/23/FT7aR.jpg" alt="文影傳承徵文比賽優秀獎"></div>
+          <div class="portfolio-info">
+            <span class="badge b-gold"><i class="ri-vip-crown-fill"></i> 高中組優秀獎</span>
+            <h3>文影傳承：「探索五千年中華文化與金融歷史」徵文比賽</h3>
+            <p class="sub-award-text">大學與銀行聯合舉辦</p>
+
+            <div class="professor-review-box">
+              <div class="review-title">
+                <i class="ri-book-open-fill"></i>
+                <strong>獲獎作品與導論內容概要</strong>
+                <span class="professor-title">澳門大學澳門研究中心 / 中國歷史文化中心 / 立橋銀行</span>
+              </div>
+              <p class="review-content">獲澳門大學澳門研究中心、澳門大學中國歷史文化中心與立橋銀行聯合舉辦之「文影傳承：探索五千年中華文化與金融歷史」徵文比賽高中組優秀獎。以散文形式梳理中國古代金融發展脈絡，將歷史人文與經濟財政議題相結合，深入探討傳統商業文明的演變。</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-card">
+          <div class="portfolio-img-box"><img src="https://a1.ax1x.com/2026/06/24/FcX8E.jpg" alt="我讀孔子徵文比賽優良獎"></div>
+          <div class="portfolio-info"><span class="badge b-blue">地區榮譽</span>
+            <h3>全澳中學生「我讀孔子」徵文</h3>
+            <p>高中組 - 優良獎</p>
+          </div>
+        </div>
+
+        <div class="portfolio-card">
+          <div class="portfolio-img-box"><img src="https://a1.ax1x.com/2026/06/24/FcgA0.jpg" alt="澳門學生中文硬筆書法比賽"></div>
+          <div class="portfolio-info"><span class="badge b-purple">表現優異</span>
+            <h3>全澳學生中文硬筆書法比賽</h3>
+            <p>高中組 - 入選獎</p>
+          </div>
+        </div>
+
+        <div class="portfolio-card">
+          <div class="portfolio-img-box"><img src="https://a1.ax1x.com/2026/06/24/Fccch.jpg" alt="澳門手作人創意製作比賽"></div>
+          <div class="portfolio-info"><span class="badge b-orange">創意獎項</span>
+            <h3>澳門手作人創意製作比賽</h3>
+            <p>學生組 - 優異獎</p>
+          </div>
+        </div>
+
+        <div class="portfolio-card">
+          <div class="portfolio-img-box"><img src="https://a1.ax1x.com/2026/06/24/Fc2Eb.jpg" alt="雷山縣司法局詩歌徵文比賽"></div>
+          <div class="portfolio-info"><span class="badge b-green">官方機構</span>
+            <h3>雷山縣司法局法治主題詩歌徵文</h3>
+            <p>法治主題詩歌徵文 - 入圍獎</p>
+          </div>
+        </div>
+
+        <div class="portfolio-card">
+          <div class="portfolio-img-box"><img src="https://a1.ax1x.com/2026/06/24/FcJvI.jpg" alt="復旦大學高中生夏令營結業證書"></div>
+          <div class="portfolio-info"><span class="badge b-purple">學術結業</span>
+            <h3>復旦大學高中生夏令營</h3>
+            <p>「中國經濟與金融」專題課程結業</p>
+          </div>
+        </div>
+
+        <div class="portfolio-card">
+          <div class="portfolio-img-box"><img src="https://a1.ax1x.com/2026/06/23/FTASX.jpg" alt="第15屆澳門青少年外交知識競賽"></div>
+          <div class="portfolio-info"><span class="badge b-pink">外交知識</span>
+            <h3>青少年外交知識競賽</h3>
+            <p>第15屆澳門青少年外交知識競賽證書</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div id="artworkPopup" class="art-popup-overlay" onclick="closeArtwork()">
+    <span class="art-popup-close" onclick="closeArtwork()">&times;</span>
+    <div class="art-popup-wrapper" onclick="event.stopPropagation()">
+      <img id="popupImg" src="" alt="書法作品">
+      <div id="popupTitle" class="art-popup-title"></div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <p>© 2026 鄭詠怡 Cheang Weng I. All Rights Reserved.</p>
+  </footer>
+
+</body>
+
+</html>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
